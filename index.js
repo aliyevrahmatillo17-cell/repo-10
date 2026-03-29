@@ -1,1 +1,1 @@
-console.log("Hello from repo-10");
+console.log('Hello from repo-10');
